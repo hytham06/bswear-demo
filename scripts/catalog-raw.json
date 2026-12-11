@@ -1,0 +1,6150 @@
+[
+  {
+    "id": 15604567048436,
+    "handle": "gym-pant",
+    "title": "Printed Fleece Pant",
+    "productType": "",
+    "tags": [
+      "men",
+      "Pants"
+    ],
+    "price": 22,
+    "rawPrice": "22.000",
+    "sizes": [
+      "Black",
+      "White"
+    ],
+    "variants": [
+      {
+        "id": 68555850285300,
+        "title": "Black / M",
+        "price": 22,
+        "available": true
+      },
+      {
+        "id": 68555850318068,
+        "title": "Black / L",
+        "price": 22,
+        "available": true
+      },
+      {
+        "id": 68555850350836,
+        "title": "Black / XL",
+        "price": 22,
+        "available": true
+      },
+      {
+        "id": 68555850383604,
+        "title": "White / M",
+        "price": 22,
+        "available": true
+      },
+      {
+        "id": 68555850416372,
+        "title": "White / L",
+        "price": 22,
+        "available": true
+      },
+      {
+        "id": 68555850449140,
+        "title": "White / XL",
+        "price": 22,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0005_Straighten_and_smooth_the_trouser_silhouette_while_preserving_the_exact_original_dark_blue_mottled_fabri.jpg?v=1796382535",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0002_IMG_9914.jpg?v=1796382534",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0004_IMG_9912.jpg?v=1796382535",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0003_IMG_9913.jpg?v=1796382535",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0001_IMG_9916.jpg?v=1796382534",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0004_Straighten_and_smooth_the_trouser_silhouette_while_preserving_the_exact_original_dark_blue_mottled_fabri.jpg?v=1796382535",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0002_IMG_9922.jpg?v=1796382534",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0005_Straighten_and_smooth_the_trou2.jpg?v=1796382534",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0003_IMG_9921.jpg?v=1796382535",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0001_IMG_9924.jpg?v=1796382534",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0000_IMG_9925.jpg?v=1796382534",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Printed Fleece Pant"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/gym-pant"
+  },
+  {
+    "id": 15604705919220,
+    "handle": "womens-essential-heavyweight-hoodie",
+    "title": "Women's Essential Heavyweight Hoodie",
+    "productType": "",
+    "tags": [
+      "women"
+    ],
+    "price": 35,
+    "rawPrice": "35.000",
+    "sizes": [
+      "Burgundy",
+      "Black",
+      "Gray",
+      "Dark Gray"
+    ],
+    "variants": [
+      {
+        "id": 68556437160180,
+        "title": "Burgundy / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437192948,
+        "title": "Burgundy / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437225716,
+        "title": "Burgundy / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437258484,
+        "title": "Burgundy / XL",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437291252,
+        "title": "Black / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437324020,
+        "title": "Black / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437356788,
+        "title": "Black / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437389556,
+        "title": "Black / XL",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437422324,
+        "title": "Gray / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437455092,
+        "title": "Gray / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437487860,
+        "title": "Gray / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437520628,
+        "title": "Gray / XL",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437553396,
+        "title": "Dark Gray / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437586164,
+        "title": "Dark Gray / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437618932,
+        "title": "Dark Gray / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68556437651700,
+        "title": "Dark Gray / XL",
+        "price": 35,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0019_IMG_9790.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0018_IMG_9791.jpg?v=1796339202",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0020_IMG_9788.jpg?v=1796339202",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0016_IMG_9795.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0017_IMG_9792.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0013_IMG_9810.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0014_IMG_9809.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0007_IMG_9811.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0006_IMG_9812.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0005_IMG_9813.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0002_IMG_9820.jpg?v=1796339202",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0003_IMG_9816.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0001_IMG_9821.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0004_IMG_9827.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0000_IMG_9823.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0012_IMG_9804.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0008_IMG_9808.jpg?v=1796339202",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0011_IMG_9805.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0009_IMG_9802.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0010_IMG_9806.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-3_0015_IMG_9803.jpg?v=1796339201",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Women's Essential Heavyweight Hoodie"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/womens-essential-heavyweight-hoodie"
+  },
+  {
+    "id": 15604579729652,
+    "handle": "cropped-leather-effect-jacket",
+    "title": "Cropped Leather Effect Jacket",
+    "productType": "",
+    "tags": [
+      "women"
+    ],
+    "price": 54,
+    "rawPrice": "54.000",
+    "sizes": [
+      "Red",
+      "White",
+      "Pink"
+    ],
+    "variants": [
+      {
+        "id": 68555892064500,
+        "title": "Red / S",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892097268,
+        "title": "Red / M",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892130036,
+        "title": "Red / L",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892162804,
+        "title": "Red / XL",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892195572,
+        "title": "White / S",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892228340,
+        "title": "White / M",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892261108,
+        "title": "White / L",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892293876,
+        "title": "White / XL",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892326644,
+        "title": "Pink / S",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892359412,
+        "title": "Pink / M",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892392180,
+        "title": "Pink / L",
+        "price": 54,
+        "available": true
+      },
+      {
+        "id": 68555892424948,
+        "title": "Pink / XL",
+        "price": 54,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0007_IMG_9776_9e5a4601-2742-46d9-93c3-e0ea1eebdf02.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0008_IMG_9773_7307f61a-126f-4743-9257-0a706a067ddb.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0006_IMG_9777_1be09f68-9d8f-418a-b11b-71e8a8954bf8.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0005_IMG_9779_be5ddc0b-7856-4c91-874d-87944f1394ee.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0010_IMG_9780_a7fe10d2-0f48-45a3-a2a9-4a852032a3b4.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0000_IMG_9781_1a8978e7-34a7-4cc7-b2ac-dcc982ba177d.jpg?v=1796338809",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0022_IMG_9755_6da30c43-e7fd-4ba1-8789-82822de04c1e.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0021_IMG_9757_d05c0c57-8401-4d9f-84b0-e604cb7b77b2.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0020_IMG_9758_c020ad19-a031-4c4b-bea0-abe11b45f338.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0017_IMG_9763_62670b1f-e665-4f4a-a23f-990fc69f3e31.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0018_IMG_9761_b9c75247-5106-4585-8392-6305de40f934.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0002_IMG_9765_1c7e46a1-b074-4ff5-9a2f-ceb78e8913d1.jpg?v=1796338809",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0016_IMG_9766_089f2b78-bbb1-4804-907d-cfaa0127489a.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0015_IMG_9767_6d3ea678-f6e7-4fad-99b9-4dcc23cd5af9.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0014_IMG_9768_819d321c-2b74-4698-ab34-7ebfd34cadb4.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0012_IMG_9770_41008391-6e26-41e2-bff9-552ae9efbeb0.jpg?v=1796338811",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0001_IMG_9771_1f6b835b-fc6b-45a4-b897-68e543108540.jpg?v=1796338809",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0013_IMG_9769_58d402ee-462a-4529-b62d-0e53bf9b0ff2.jpg?v=1796338809",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Cropped Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0005_Background_a9a384e6-17f6-437f-a1fd-480852f53260.jpg?v=1796338810",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Cropped Leather Effect Jacket"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/cropped-leather-effect-jacket"
+  },
+  {
+    "id": 15604577370356,
+    "handle": "leather-effect-jacket",
+    "title": "Leather Effect Jacket",
+    "productType": "",
+    "tags": [
+      "women"
+    ],
+    "price": 49,
+    "rawPrice": "49.000",
+    "sizes": [
+      "Red",
+      "White"
+    ],
+    "variants": [
+      {
+        "id": 68555886002420,
+        "title": "Red / S",
+        "price": 49,
+        "available": true
+      },
+      {
+        "id": 68555886035188,
+        "title": "Red / M",
+        "price": 49,
+        "available": true
+      },
+      {
+        "id": 68555886067956,
+        "title": "Red / L",
+        "price": 49,
+        "available": true
+      },
+      {
+        "id": 68555886100724,
+        "title": "Red / XL",
+        "price": 49,
+        "available": true
+      },
+      {
+        "id": 68555886133492,
+        "title": "White / S",
+        "price": 49,
+        "available": true
+      },
+      {
+        "id": 68555886166260,
+        "title": "White / M",
+        "price": 49,
+        "available": true
+      },
+      {
+        "id": 68555886199028,
+        "title": "White / L",
+        "price": 49,
+        "available": true
+      },
+      {
+        "id": 68555886231796,
+        "title": "White / XL",
+        "price": 49,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0026_IMG_9748_4969d140-6f17-4bae-a1ef-1d1ffba15eea.jpg?v=1796338544",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0027_IMG_9746_155f3c38-4140-48af-aec7-c5a9e3862ddb.jpg?v=1796338544",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0025_IMG_9749_6dbdebbe-10b1-442d-b5c2-44aafa0f014d.jpg?v=1796338544",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0023_IMG_9752_c38d3317-eccc-4ef1-832d-1575314b86f2.jpg?v=1796338544",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0024_IMG_9751_386adb78-1f32-438d-9da2-8d45d33c6806.jpg?v=1796338544",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0003_IMG_9754_ade96a06-9e06-45fe-9ff7-50948bd78ea9.jpg?v=1796338715",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0003_IMG_9737_921f17df-df70-40e2-8adf-50c67b1abe7f.jpg?v=1796338544",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0004_IMG_9736_c5670120-d39f-4177-916d-5626ec685223.jpg?v=1796338544",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-1_0011_IMG_9743_6efc5cc0-412a-4517-b408-e28590dedb7f.jpg?v=1796338544",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Leather Effect Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-2_0004_IMG_9745_4a56960e-e7e6-4d87-9362-1604f3adec6c.jpg?v=1796338544",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Leather Effect Jacket"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/leather-effect-jacket"
+  },
+  {
+    "id": 15604573044980,
+    "handle": "hoodie",
+    "title": "Basic Heavyweight Hoodie",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 35,
+    "rawPrice": "35.000",
+    "sizes": [
+      "Black",
+      "Gray",
+      "Burgundy",
+      "Dark Gray"
+    ],
+    "variants": [
+      {
+        "id": 68555871912180,
+        "title": "Black / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555871944948,
+        "title": "Black / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555871977716,
+        "title": "Black / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872010484,
+        "title": "Black / XL",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872043252,
+        "title": "Gray / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872076020,
+        "title": "Gray / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872108788,
+        "title": "Gray / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872141556,
+        "title": "Gray / XL",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872174324,
+        "title": "Burgundy / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872207092,
+        "title": "Burgundy / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872239860,
+        "title": "Burgundy / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872272628,
+        "title": "Burgundy / XL",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872305396,
+        "title": "Dark Gray / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872338164,
+        "title": "Dark Gray / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872370932,
+        "title": "Dark Gray / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68555872403700,
+        "title": "Dark Gray / XL",
+        "price": 35,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0013_IMG_9884.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0012_IMG_9885.jpg?v=1796340599",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0011_IMG_9886.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0014_IMG_9888.jpg?v=1796340599",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0010_IMG_9887.jpg?v=1796340599",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0019_IMG_9879.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0018_IMG_9880.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0017_IMG_9881.jpg?v=1796340599",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0004_IMG_9897.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0015_IMG_9883.jpg?v=1796340599",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0003_IMG_9899.jpg?v=1796340599",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0002_IMG_9900.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0016_IMG_9882.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0000_IMG_9902.jpg?v=1796340599",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0008_IMG_9889.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0001_IMG_9901.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0007_IMG_9891.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0006_IMG_9893.jpg?v=1796340599",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0009_IMG_9896.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-6_0005_IMG_9894.jpg?v=1796340600",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Basic Heavyweight Hoodie"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/hoodie"
+  },
+  {
+    "id": 15604570390772,
+    "handle": "wool-jacket-1",
+    "title": "Wool Jacket",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 42,
+    "rawPrice": "42.000",
+    "sizes": [
+      "Black",
+      "Burgundy",
+      "Beige",
+      "Brown"
+    ],
+    "variants": [
+      {
+        "id": 68555862802676,
+        "title": "Black / S",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555862835444,
+        "title": "Black / M",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555862868212,
+        "title": "Black / L",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555862900980,
+        "title": "Black / XL",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555862933748,
+        "title": "Burgundy / S",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555862966516,
+        "title": "Burgundy / M",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555862999284,
+        "title": "Burgundy / L",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555863032052,
+        "title": "Burgundy / XL",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555863064820,
+        "title": "Beige / S",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555863097588,
+        "title": "Beige / M",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555863130356,
+        "title": "Beige / L",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555863163124,
+        "title": "Beige / XL",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555863195892,
+        "title": "Brown / S",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555863228660,
+        "title": "Brown / M",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555863261428,
+        "title": "Brown / L",
+        "price": 42,
+        "available": true
+      },
+      {
+        "id": 68555863294196,
+        "title": "Brown / XL",
+        "price": 42,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0008_IMG_9857.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0006_IMG_9861.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0009_IMG_9864.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-5_0000_IMG_9866.jpg?v=1796340236",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0005_IMG_9863.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0015_IMG_9835.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0019_IMG_9836.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0018_IMG_9838.jpg?v=1796373337",
+        "width": 1946,
+        "height": 1946,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0016_IMG_9840.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-5_0002_IMG_9841.jpg?v=1796340236",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0017_IMG_9839.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0014_IMG_9846.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0013_IMG_9847.jpg?v=1796340237",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0011_IMG_9852.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-5_0001_IMG_9853.jpg?v=1796340236",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0012_IMG_9848.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0004_IMG_9873.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0002_IMG_9875.jpg?v=1796340238",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0000_IMG_9877.jpg?v=1796340237",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-5_0003_IMG_9878.jpg?v=1796340236",
+        "width": 1800,
+        "height": 1200,
+        "alt": "Wool Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-4_0001_IMG_9876.jpg?v=1796340236",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Wool Jacket"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/wool-jacket-1"
+  },
+  {
+    "id": 15604526842100,
+    "handle": "paypal-fee",
+    "title": "PayPal Fee",
+    "productType": "Fee",
+    "tags": [
+      "hidden",
+      "paypal-fee"
+    ],
+    "price": 4,
+    "rawPrice": "4.000",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "id": 68555741855988,
+        "title": "Default Title",
+        "price": 4,
+        "available": true
+      }
+    ],
+    "images": [],
+    "url": "https://bswearofficial.com/products/paypal-fee"
+  },
+  {
+    "id": 15589277991156,
+    "handle": "men-set",
+    "title": "Regular Fit Tracksuit Trousers",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 29,
+    "rawPrice": "29.000",
+    "sizes": [
+      "Brown",
+      "Black",
+      "Gray"
+    ],
+    "variants": [
+      {
+        "id": 68521946972404,
+        "title": "Brown / S",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521947005172,
+        "title": "Black / S",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521947037940,
+        "title": "Gray / S",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521951658228,
+        "title": "Brown / M",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521951690996,
+        "title": "Brown / L",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521951723764,
+        "title": "Brown / XL",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521951756532,
+        "title": "Black / M",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521951789300,
+        "title": "Black / L",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521951822068,
+        "title": "Black / XL",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521951854836,
+        "title": "Gray / M",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521951887604,
+        "title": "Gray / L",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68521951920372,
+        "title": "Gray / XL",
+        "price": 29,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_8df4477d-0a88-4239-a5a9-d7bd2bdd54a4.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_7a0abc43-7d39-4a1d-8e0d-b732083c799e.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_b9eca5ef-932e-444c-9084-2ba9c6fc8703.jpg?v=1796077614",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_f5be8aae-c2bd-4c46-9b03-f35017c66387.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_4bf6f5b2-5d1a-42ad-950f-edd12f3a3765.jpg?v=1796077616",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_f4e755a6-5d90-4691-9e9e-c2fc99210d0f.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_25126b65-3812-45d3-9a40-83171f7f5b2a.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_4c8289ed-f445-42be-914e-c8aba071f659.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_1673e0b4-d9ac-4103-aee3-3f51d72b185e.jpg?v=1796077614",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_c2ede0c3-f149-4043-9253-d915cfcf2a8e.jpg?v=1796077614",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_51d16c27-9f7b-473f-af5d-7ace067b0b89.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_6eb1de1c-9915-4711-ae85-715be6a28dfa.jpg?v=1796077614",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_62b46315-3b61-4246-9712-f8ed427c6a36.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_42da8aa1-a289-4060-b7b7-b85257e45d58.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_8db18750-fb12-409b-a744-c74bf2bd10f9.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Trousers"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/men-set"
+  },
+  {
+    "id": 15589360173300,
+    "handle": "set-jacket",
+    "title": "Regular Fit Tracksuit Jacket",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 35,
+    "rawPrice": "35.000",
+    "sizes": [
+      "Brown",
+      "Black",
+      "Gray"
+    ],
+    "variants": [
+      {
+        "id": 68512407159028,
+        "title": "Brown / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407191796,
+        "title": "Brown / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407126260,
+        "title": "Brown / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407224564,
+        "title": "Brown / XL",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407421172,
+        "title": "Black / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407453940,
+        "title": "Black / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407388404,
+        "title": "Black / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407486708,
+        "title": "Black / XL",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407290100,
+        "title": "Gray / S",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407322868,
+        "title": "Gray / M",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407257332,
+        "title": "Gray / L",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68512407355636,
+        "title": "Gray / XL",
+        "price": 35,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_e563d2eb-9ad7-425f-a974-4db21da409c2.jpg?v=1796372866",
+        "width": 1946,
+        "height": 1946,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_1e4df75f-8b83-4af5-9344-a419b0140846.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_51111958-3808-4d7d-aa6e-86c372cf6992.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_1c432e8b-2cea-4bc2-ac7e-3fd79f54d466.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_071bf816-ed69-4f27-a69e-dc0ee6ec6435.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_427e2d3a-7098-46b0-9d4b-8167e3070de9.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_1d2d2eeb-e19a-4c9c-bee2-afb2909a44a1.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_4d3fe43c-cea7-40d0-b90e-0f275958bcdb.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_da03867c-b049-47a1-8e16-ea32ac21b03d.jpg?v=1796077615",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-14.jpg?v=1796079412",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-15.jpg?v=1796079412",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-16.jpg?v=1796079412",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Untitled-17.jpg?v=1796079412",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Regular Fit Tracksuit Jacket"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/set-jacket"
+  },
+  {
+    "id": 15589277729012,
+    "handle": "cardigan-jacket",
+    "title": "Viscose Rib Knit Zip Up Cardigan",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 39,
+    "rawPrice": "39.000",
+    "sizes": [
+      "Black",
+      "Brown",
+      "Navy"
+    ],
+    "variants": [
+      {
+        "id": 68520971075828,
+        "title": "Black / S",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971108596,
+        "title": "Black / M",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971141364,
+        "title": "Black / L",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971174132,
+        "title": "Black / XL",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971206900,
+        "title": "Brown / S",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971239668,
+        "title": "Brown / M",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971272436,
+        "title": "Brown / L",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971305204,
+        "title": "Brown / XL",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971337972,
+        "title": "Navy / S",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971370740,
+        "title": "Navy / M",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971403508,
+        "title": "Navy / L",
+        "price": 39,
+        "available": true
+      },
+      {
+        "id": 68520971436276,
+        "title": "Navy / XL",
+        "price": 39,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_d821e825-847d-417b-8e33-3716d84b7bca.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_0c113b86-33f2-4adb-bf6b-070b7da0c3f3.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_451abab8-d9fa-46f4-8ed8-9038534ede34.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_5eb07994-276a-44c5-a624-0888c19668eb.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_de219808-e683-44f1-aa24-4a5e024fc9f6.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_1fca573c-fc55-49a7-b348-bddabefa9e8a.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_79caf917-64ea-4da8-8282-b44e25230476.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_46d930f8-c29f-4aa8-91e2-456a18a3d413.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_ffe8b3f4-4bbb-4fa8-ad5d-405862fbf6e0.jpg?v=1796372991",
+        "width": 1946,
+        "height": 1946,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_26092942-6587-447f-b588-e33079f97977.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_51dfcfb5-37df-4689-8173-70b7a74cb18f.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_a1e6ce31-4df5-4cd1-b773-5df1db50e1a7.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_60035683-1893-48dd-a67e-163b579db082.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_e8ced6a9-88d6-4a37-92fc-f16a4d30b8d5.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_1ef02fd6-3ef2-40b3-b0b2-90ab9b72d22f.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_24333dea-c2cd-48c1-b0fa-e7590f9efc2e.jpg?v=1796077611",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Viscose Rib Knit Zip Up Cardigan"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/cardigan-jacket"
+  },
+  {
+    "id": 15589277761780,
+    "handle": "flow-shirt",
+    "title": "Unfinished Crewneck Sweatshirt",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 24,
+    "rawPrice": "24.000",
+    "sizes": [
+      "Black",
+      "White"
+    ],
+    "variants": [
+      {
+        "id": 68521029927156,
+        "title": "Black / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68521036054772,
+        "title": "Black / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68521036087540,
+        "title": "Black / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68521036120308,
+        "title": "Black / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68570507641076,
+        "title": "Black / XXL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68521029959924,
+        "title": "White / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68521036153076,
+        "title": "White / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68521036185844,
+        "title": "White / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68521036218612,
+        "title": "White / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68570507673844,
+        "title": "White / XXL",
+        "price": 24,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_444b33e6-fbe9-44ab-b4a0-5562d974608b.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_abca5029-a66d-44ca-8559-3862acaf98a5.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_054d9685-e3bd-45a1-a9e4-7caba02f4f8d.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_0a224b75-8179-4226-aa9c-a3eb6ad7270a.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_aab18559-00af-4749-bd34-51ec93586fe4.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_4c6bb982-5909-477f-9237-9ef671dc40d2.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_68eb475c-0653-4014-8783-b94a8b882afe.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_54667bbe-213e-4c8f-982c-de3ac99c6037.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_871c2b6a-deb2-4ae5-a677-9a484a6277e5.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_02a97a83-7332-47ec-ab9e-adb44ae88978.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_936f38c3-fb79-496a-9a49-af582ccc42d0.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_33f3e790-6f06-45c9-a912-ce769da9450f.jpg?v=1796077612",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Unfinished Crewneck Sweatshirt"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/flow-shirt"
+  },
+  {
+    "id": 15589267964148,
+    "handle": "patterned-pants",
+    "title": "Buffalo Check Fleece Pants",
+    "productType": "",
+    "tags": [
+      "men",
+      "Pants"
+    ],
+    "price": 21,
+    "rawPrice": "21.000",
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "id": 68518080610548,
+        "title": "S / Red- black",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 68518081888500,
+        "title": "M / Red- black",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 68518081921268,
+        "title": "L / Red- black",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 68518081954036,
+        "title": "XL / Red- black",
+        "price": 21,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_ebc50477-bb9d-462f-a420-77fc06cc02f1.jpg?v=1796077244",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Buffalo Check Fleece Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_07f9cee9-f567-4da1-873a-99f90eb83270.jpg?v=1796077243",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Buffalo Check Fleece Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/download_52d63dab-7c55-4d17-bf4c-193d05d15ee3.jpg?v=1796077243",
+        "width": 1946,
+        "height": 2919,
+        "alt": "Buffalo Check Fleece Pants"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/patterned-pants"
+  },
+  {
+    "id": 15472646684916,
+    "handle": "half-zip-knit-sweater",
+    "title": "Half-Zip Knit Sweater",
+    "productType": "",
+    "tags": [
+      "men",
+      "Zipper pullover sweatshirt"
+    ],
+    "price": 24,
+    "rawPrice": "24.000",
+    "sizes": [
+      "Beige",
+      "Dark Gray",
+      "Gray",
+      "Honey brown",
+      "Burgundy"
+    ],
+    "variants": [
+      {
+        "id": 67994209321204,
+        "title": "Beige / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209353972,
+        "title": "Beige / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209386740,
+        "title": "Beige / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209419508,
+        "title": "Beige / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68539826929908,
+        "title": "Beige / XXL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209485044,
+        "title": "Dark Gray / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209517812,
+        "title": "Dark Gray / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209550580,
+        "title": "Dark Gray / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209583348,
+        "title": "Dark Gray / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68539826962676,
+        "title": "Dark Gray / XXL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209648884,
+        "title": "Gray / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209681652,
+        "title": "Gray / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209714420,
+        "title": "Gray / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209747188,
+        "title": "Gray / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68539826995444,
+        "title": "Gray / XXL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209812724,
+        "title": "Honey brown / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209845492,
+        "title": "Honey brown / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209878260,
+        "title": "Honey brown / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209911028,
+        "title": "Honey brown / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68539827028212,
+        "title": "Honey brown / XXL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994209976564,
+        "title": "Burgundy / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994210009332,
+        "title": "Burgundy / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994210042100,
+        "title": "Burgundy / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67994210074868,
+        "title": "Burgundy / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 68539827060980,
+        "title": "Burgundy / XXL",
+        "price": 24,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2746_6ade5da0-5ec7-465d-ace3-b6e7407d5592.jpg?v=1793371205",
+        "width": 853,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2747_e03cb0ae-8340-4770-a742-5d3636f4b424.jpg?v=1793371205",
+        "width": 853,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2756_26bf6986-bd26-4c13-b476-7c125841a609.jpg?v=1793371206",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2761_fbee24fd-287f-4a6f-a382-6f11142bbfe2.jpg?v=1793371205",
+        "width": 683,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2764_d4affc2b-3f60-456c-a09d-0a621927f729.jpg?v=1793371205",
+        "width": 853,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2769_025f9e4e-fc74-450b-94c8-1343d2b3e620.jpg?v=1793371205",
+        "width": 853,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2777_f135120b-d4f0-46af-8fa7-6d68c40b20ca.jpg?v=1793371205",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2780_4c22d25c-7446-43d6-ae3f-1d79483e8367.jpg?v=1793371205",
+        "width": 683,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2781.jpg?v=1793371205",
+        "width": 853,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2784.jpg?v=1793371205",
+        "width": 853,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2792.jpg?v=1793371206",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2794_36b336a9-09d5-4b69-910b-91ce48677cb4.jpg?v=1793371205",
+        "width": 683,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2796.jpg?v=1793371205",
+        "width": 853,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2803.jpg?v=1793371205",
+        "width": 867,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2812_16d3a306-8b2c-4086-8dca-955ccc9b10df.jpg?v=1793371205",
+        "width": 683,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2815.jpg?v=1793371205",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2819.jpg?v=1793371206",
+        "width": 853,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2823.jpg?v=1793371205",
+        "width": 853,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2828.jpg?v=1793371205",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Half-Zip Knit Sweater"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2834_db8b0bdb-5028-42c8-a102-ea9311c4ab21.jpg?v=1793371205",
+        "width": 683,
+        "height": 1280,
+        "alt": "Half-Zip Knit Sweater"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/half-zip-knit-sweater"
+  },
+  {
+    "id": 15472644292852,
+    "handle": "teddy-jacket",
+    "title": "Teddy Jacket",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 29,
+    "rawPrice": "29.000",
+    "sizes": [
+      "Navy",
+      "Beige"
+    ],
+    "variants": [
+      {
+        "id": 67994200965364,
+        "title": "Navy / S",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 67994200998132,
+        "title": "Navy / M",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 67994201030900,
+        "title": "Navy / L",
+        "price": 29,
+        "available": false
+      },
+      {
+        "id": 67994201063668,
+        "title": "Navy / XL",
+        "price": 29,
+        "available": false
+      },
+      {
+        "id": 68539786232052,
+        "title": "Navy / XXL",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 67994201129204,
+        "title": "Beige / S",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 67994201161972,
+        "title": "Beige / M",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 67994201194740,
+        "title": "Beige / L",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 67994201227508,
+        "title": "Beige / XL",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 68539786264820,
+        "title": "Beige / XXL",
+        "price": 29,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2610.jpg?v=1793371963",
+        "width": 853,
+        "height": 1280,
+        "alt": "Teddy Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2632.jpg?v=1793371963",
+        "width": 853,
+        "height": 1280,
+        "alt": "Teddy Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2627.jpg?v=1793371964",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Teddy Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2630.jpg?v=1793371964",
+        "width": 682,
+        "height": 1280,
+        "alt": "Teddy Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2644.jpg?v=1793376840",
+        "width": 853,
+        "height": 853,
+        "alt": "Teddy Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2638.jpg?v=1793371964",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Teddy Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2639.jpg?v=1793371964",
+        "width": 683,
+        "height": 1280,
+        "alt": "Teddy Jacket"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/teddy-jacket"
+  },
+  {
+    "id": 15472643408116,
+    "handle": "slim-fit-basic-t-shirt",
+    "title": "Slim Fit Basic T-shirt",
+    "productType": "",
+    "tags": [
+      "men",
+      "T-Shirts"
+    ],
+    "price": 18,
+    "rawPrice": "18.000",
+    "sizes": [
+      "Black",
+      "White"
+    ],
+    "variants": [
+      {
+        "id": 67994195722484,
+        "title": "Black / S",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 67994195755252,
+        "title": "Black / M",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 67994195788020,
+        "title": "Black / L",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 67994195820788,
+        "title": "Black / XL",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 67994195853556,
+        "title": "Black / XXL",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 67994195886324,
+        "title": "White / S",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 67994195919092,
+        "title": "White / M",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 67994195951860,
+        "title": "White / L",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 67994195984628,
+        "title": "White / XL",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 67994196017396,
+        "title": "White / XXL",
+        "price": 18,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2837.jpg?v=1793369362",
+        "width": 853,
+        "height": 1280,
+        "alt": "Slim Fit Basic T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2838.jpg?v=1793369362",
+        "width": 853,
+        "height": 1280,
+        "alt": "Slim Fit Basic T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2839.jpg?v=1793369362",
+        "width": 853,
+        "height": 1280,
+        "alt": "Slim Fit Basic T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2848.jpg?v=1793369362",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Slim Fit Basic T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2851.jpg?v=1793369362",
+        "width": 853,
+        "height": 1280,
+        "alt": "Slim Fit Basic T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2854.jpg?v=1793369362",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Slim Fit Basic T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2857.jpg?v=1793369362",
+        "width": 853,
+        "height": 1280,
+        "alt": "Slim Fit Basic T-shirt"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/slim-fit-basic-t-shirt"
+  },
+  {
+    "id": 15472627745012,
+    "handle": "active-zip-jacket",
+    "title": "Active Zip Jacket",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 21,
+    "rawPrice": "21.000",
+    "sizes": [
+      "BLACK",
+      "Navy",
+      "Gray"
+    ],
+    "variants": [
+      {
+        "id": 67994076643572,
+        "title": "BLACK / S",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994076676340,
+        "title": "BLACK / M",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994076709108,
+        "title": "BLACK / L",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994076741876,
+        "title": "BLACK / XL",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 68539889811700,
+        "title": "BLACK / XXL",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994076807412,
+        "title": "Navy / S",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994076840180,
+        "title": "Navy / M",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994076872948,
+        "title": "Navy / L",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994076905716,
+        "title": "Navy / XL",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 68539889844468,
+        "title": "Navy / XXL",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994076971252,
+        "title": "Gray / S",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994077004020,
+        "title": "Gray / M",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994077036788,
+        "title": "Gray / L",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 67994077069556,
+        "title": "Gray / XL",
+        "price": 21,
+        "available": true
+      },
+      {
+        "id": 68539889877236,
+        "title": "Gray / XXL",
+        "price": 21,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2553.jpg?v=1793372035",
+        "width": 853,
+        "height": 1280,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2547.jpg?v=1793372035",
+        "width": 853,
+        "height": 1280,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2546.jpg?v=1793372036",
+        "width": 853,
+        "height": 1280,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2563.jpg?v=1793372035",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2556.jpg?v=1793372036",
+        "width": 683,
+        "height": 1280,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2545.jpg?v=1793372036",
+        "width": 683,
+        "height": 1280,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2542.jpg?v=1793372036",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2535.jpg?v=1793372035",
+        "width": 853,
+        "height": 1280,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2528.jpg?v=1793372035",
+        "width": 853,
+        "height": 1280,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2520.jpg?v=1793372036",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2519.jpg?v=1793372036",
+        "width": 683,
+        "height": 1280,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2512.jpg?v=1793375946",
+        "width": 853,
+        "height": 853,
+        "alt": "Active Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2505.jpg?v=1793372035",
+        "width": 853,
+        "height": 1280,
+        "alt": "Active Zip Jacket"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/active-zip-jacket"
+  },
+  {
+    "id": 15470544945396,
+    "handle": "winter-sweatpants",
+    "title": "Winter Sweatpants",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 24,
+    "rawPrice": "24.000",
+    "sizes": [
+      "White",
+      "Navy",
+      "Black"
+    ],
+    "variants": [
+      {
+        "id": 67986271109364,
+        "title": "White / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67986271142132,
+        "title": "White / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67986271174900,
+        "title": "White / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67986271207668,
+        "title": "White / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67986271240436,
+        "title": "Navy / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67986271273204,
+        "title": "Navy / M",
+        "price": 24,
+        "available": false
+      },
+      {
+        "id": 67986271305972,
+        "title": "Navy / L",
+        "price": 24,
+        "available": false
+      },
+      {
+        "id": 67986271338740,
+        "title": "Navy / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67986271371508,
+        "title": "Black / S",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67986271404276,
+        "title": "Black / M",
+        "price": 24,
+        "available": false
+      },
+      {
+        "id": 67986271437044,
+        "title": "Black / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 67986271469812,
+        "title": "Black / XL",
+        "price": 24,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2576.jpg?v=1793375899",
+        "width": 853,
+        "height": 853,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2568.jpg?v=1793372092",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2571.jpg?v=1793372092",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2575.jpg?v=1793372092",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2588.jpg?v=1793372092",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2593.jpg?v=1793372091",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2594.jpg?v=1793372092",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2596.jpg?v=1793372092",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2599.jpg?v=1793372092",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2603.jpg?v=1793372092",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2607.jpg?v=1793372092",
+        "width": 853,
+        "height": 1280,
+        "alt": "Winter Sweatpants"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/winter-sweatpants"
+  },
+  {
+    "id": 15470510702836,
+    "handle": "heavyweight-zip-jacket",
+    "title": "Heavyweight Zip Jacket",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 34,
+    "rawPrice": "34.000",
+    "sizes": [
+      "Gray",
+      "Burgundy",
+      "Brown",
+      "BLACK",
+      "Beige",
+      "oliva"
+    ],
+    "variants": [
+      {
+        "id": 67995680866548,
+        "title": "Gray / S",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67995680899316,
+        "title": "Gray / M",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67995680932084,
+        "title": "Gray / L",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67995680964852,
+        "title": "Gray / XL",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284675316,
+        "title": "Burgundy / S",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284708084,
+        "title": "Burgundy / M",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284740852,
+        "title": "Burgundy / L",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284773620,
+        "title": "Burgundy / XL",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284806388,
+        "title": "Brown / S",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284839156,
+        "title": "Brown / M",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284871924,
+        "title": "Brown / L",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284904692,
+        "title": "Brown / XL",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284937460,
+        "title": "BLACK / S",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986284970228,
+        "title": "BLACK / M",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285002996,
+        "title": "BLACK / L",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285035764,
+        "title": "BLACK / XL",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285068532,
+        "title": "Beige / S",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285101300,
+        "title": "Beige / M",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285134068,
+        "title": "Beige / L",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285166836,
+        "title": "Beige / XL",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285199604,
+        "title": "oliva / S",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285232372,
+        "title": "oliva / M",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285265140,
+        "title": "oliva / L",
+        "price": 34,
+        "available": true
+      },
+      {
+        "id": 67986285297908,
+        "title": "oliva / XL",
+        "price": 34,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2902.jpg?v=1793371546",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2890.jpg?v=1793371546",
+        "width": 853,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2904.jpg?v=1793371546",
+        "width": 683,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2944.jpg?v=1793377652",
+        "width": 624,
+        "height": 941,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2952.jpg?v=1793377592",
+        "width": 698,
+        "height": 1051,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2957.jpg?v=1793371546",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2956.jpg?v=1793371546",
+        "width": 683,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2937.jpg?v=1793371546",
+        "width": 853,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2934.jpg?v=1793371546",
+        "width": 853,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2940.jpg?v=1793371546",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2942.jpg?v=1793371546",
+        "width": 683,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2872.jpg?v=1793371546",
+        "width": 853,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2865.jpg?v=1793371546",
+        "width": 853,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2875.jpg?v=1793371546",
+        "width": 683,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2888.jpg?v=1793371546",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2906.jpg?v=1793371546",
+        "width": 853,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2911.jpg?v=1793371546",
+        "width": 853,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2916.jpg?v=1793371546",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2917.jpg?v=1793371546",
+        "width": 683,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2920.jpg?v=1793371546",
+        "width": 853,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2927.jpg?v=1793371546",
+        "width": 683,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2924.jpg?v=1793371546",
+        "width": 853,
+        "height": 1280,
+        "alt": "Heavyweight Zip Jacket"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2932.jpg?v=1793371546",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Heavyweight Zip Jacket"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/heavyweight-zip-jacket"
+  },
+  {
+    "id": 15468744114420,
+    "handle": "henley-shirt",
+    "title": "Henley Shirt",
+    "productType": "",
+    "tags": [
+      "men",
+      "T-Shirts"
+    ],
+    "price": 26,
+    "rawPrice": "26.000",
+    "sizes": [
+      "oliva",
+      "Burgundy",
+      "Beige",
+      "BLACK",
+      "Brown",
+      "Mocha Brown"
+    ],
+    "variants": [
+      {
+        "id": 67994029424884,
+        "title": "oliva / S",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029457652,
+        "title": "oliva / M",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029490420,
+        "title": "oliva / L",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029523188,
+        "title": "oliva / XL",
+        "price": 26,
+        "available": false
+      },
+      {
+        "id": 68523507155188,
+        "title": "oliva / XXL",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029588724,
+        "title": "Burgundy / S",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029621492,
+        "title": "Burgundy / M",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029654260,
+        "title": "Burgundy / L",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029687028,
+        "title": "Burgundy / XL",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 68523507187956,
+        "title": "Burgundy / XXL",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029752564,
+        "title": "Beige / S",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029785332,
+        "title": "Beige / M",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029818100,
+        "title": "Beige / L",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029850868,
+        "title": "Beige / XL",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 68523507220724,
+        "title": "Beige / XXL",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029916404,
+        "title": "BLACK / S",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029949172,
+        "title": "BLACK / M",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994029981940,
+        "title": "BLACK / L",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994030014708,
+        "title": "BLACK / XL",
+        "price": 26,
+        "available": false
+      },
+      {
+        "id": 68523507253492,
+        "title": "BLACK / XXL",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994030080244,
+        "title": "Brown / S",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994030113012,
+        "title": "Brown / M",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994030145780,
+        "title": "Brown / L",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67994030178548,
+        "title": "Brown / XL",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 68523507286260,
+        "title": "Brown / XXL",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67995600617716,
+        "title": "Mocha Brown / S",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67995600650484,
+        "title": "Mocha Brown / M",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67995600683252,
+        "title": "Mocha Brown / L",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 67995600716020,
+        "title": "Mocha Brown / XL",
+        "price": 26,
+        "available": true
+      },
+      {
+        "id": 68523507319028,
+        "title": "Mocha Brown / XXL",
+        "price": 26,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2669_ee6ed0ca-4ac1-49aa-8de2-ea59e34d99aa.jpg?v=1793369169",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2676_d818002e-68c4-4bb4-8f99-2c0a5ae4e5ca.jpg?v=1793369169",
+        "width": 683,
+        "height": 1024,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2677_571c279a-2bbe-4fd7-a6d5-71530de0df3c.jpg?v=1793369169",
+        "width": 683,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2671_c95cabe4-9647-4b62-bb57-ba1e0a9084fc.jpg?v=1793369169",
+        "width": 1280,
+        "height": 853,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/d3114f80-ce1d-4441-b5dc-0a355334a451.jpg?v=1793307159",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2649_e366d259-c5b3-4022-91ba-e2077b35f3af.jpg?v=1793369169",
+        "width": 1365,
+        "height": 2048,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2655_9900d0a5-261c-471f-a0cd-bf047679e9b6.jpg?v=1793369170",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2687_0755a386-f80e-4af1-a182-290ad1212502.jpg?v=1793369170",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2692_753a126a-cd59-49c6-b98e-bc6b64ae247f.jpg?v=1793369169",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2697_11660351-78b9-401b-a697-356635730fe1.jpg?v=1793369170",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2699_83df0f6a-9c5e-45e6-ac4a-689ec87c0021.jpg?v=1793369169",
+        "width": 683,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2702_93e5c76d-c3fc-435b-997e-e4b18b38bf4f.jpg?v=1793369170",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2703_9153419c-c21b-4471-9199-96b0116ea59d.jpg?v=1793369169",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2711_1dae5e60-8117-4ee0-a59d-f5b087b608d3.jpg?v=1793369169",
+        "width": 1280,
+        "height": 853,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2713_2e16483d-7aa8-4a82-9641-0af6ec672277.jpg?v=1793369170",
+        "width": 683,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2716_83025e5a-0eb7-4535-bd13-a79f7b8699c7.jpg?v=1793369169",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2720_1eb831e9-2232-4002-82b9-2bd551db1558.jpg?v=1793369169",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2722_586fd6c3-8d9f-4c0c-af8d-0fd514fddc3f.jpg?v=1793369169",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2724_25847f4f-9d11-4fbf-aec1-fbcf0fecbfae.jpg?v=1793369169",
+        "width": 683,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2725_3d02c9c4-48b3-4eff-9b02-f8bfa890da36.jpg?v=1793369169",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2731_2385601e-ecf4-4bca-bd0f-57b7dce753d6.jpg?v=1793369170",
+        "width": 853,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2732_d12b5b3c-41a9-4aa6-8436-dc1b02659037.jpg?v=1793369170",
+        "width": 1280,
+        "height": 1024,
+        "alt": "Henley Shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/SAM_2734_5fef0af6-fa90-4dbe-b6ff-6237f876d96b.jpg?v=1793369170",
+        "width": 683,
+        "height": 1280,
+        "alt": "Henley Shirt"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/henley-shirt"
+  },
+  {
+    "id": 9638478053620,
+    "handle": "birkenstock-is-open",
+    "title": "Birkenstock Arizona",
+    "productType": "",
+    "tags": [
+      "men"
+    ],
+    "price": 35,
+    "rawPrice": "35.000",
+    "sizes": [
+      "Beige"
+    ],
+    "variants": [
+      {
+        "id": 50514384748788,
+        "title": "Beige / 41",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 50514385535220,
+        "title": "Beige / 42",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 50514385567988,
+        "title": "Beige / 43",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 50514385600756,
+        "title": "Beige / 44",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 50514385633524,
+        "title": "Beige / 45",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 50514385666292,
+        "title": "Beige / 46",
+        "price": 35,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG-5614.jpg?v=1790027326",
+        "width": 900,
+        "height": 1125,
+        "alt": "Birkenstock Arizona"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG-5616.jpg?v=1790027326",
+        "width": 900,
+        "height": 1125,
+        "alt": "Birkenstock Arizona"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG-5615.jpg?v=1790027326",
+        "width": 900,
+        "height": 1125,
+        "alt": "Birkenstock Arizona"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG-5613.jpg?v=1790027326",
+        "width": 900,
+        "height": 1125,
+        "alt": "Birkenstock Arizona"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/birkenstock-is-open"
+  },
+  {
+    "id": 9637224382708,
+    "handle": "birkenstock",
+    "title": "Birkenstock Boston",
+    "productType": "",
+    "tags": [
+      "men",
+      "Shoes",
+      "women"
+    ],
+    "price": 35,
+    "rawPrice": "35.000",
+    "sizes": [
+      "Beige",
+      "Black",
+      "Brown",
+      "Dark Beige"
+    ],
+    "variants": [
+      {
+        "id": 68694765273332,
+        "title": "Beige / 36",
+        "price": 35,
+        "available": false
+      },
+      {
+        "id": 68694765306100,
+        "title": "Beige / 37",
+        "price": 35,
+        "available": false
+      },
+      {
+        "id": 68694765338868,
+        "title": "Beige / 38",
+        "price": 35,
+        "available": false
+      },
+      {
+        "id": 68694765371636,
+        "title": "Beige / 39",
+        "price": 35,
+        "available": false
+      },
+      {
+        "id": 68694765404404,
+        "title": "Beige / 40",
+        "price": 35,
+        "available": false
+      },
+      {
+        "id": 49291275206900,
+        "title": "Beige / 41",
+        "price": 35,
+        "available": false
+      },
+      {
+        "id": 49291275239668,
+        "title": "Beige / 42",
+        "price": 35,
+        "available": false
+      },
+      {
+        "id": 49291275272436,
+        "title": "Beige / 43",
+        "price": 35,
+        "available": false
+      },
+      {
+        "id": 49291275305204,
+        "title": "Beige / 44",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 49291275337972,
+        "title": "Beige / 45",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 49291275370740,
+        "title": "Beige / 46",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765437172,
+        "title": "Black / 36",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765469940,
+        "title": "Black / 37",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765502708,
+        "title": "Black / 38",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765535476,
+        "title": "Black / 39",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765568244,
+        "title": "Black / 40",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765601012,
+        "title": "Black / 41",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765633780,
+        "title": "Black / 42",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765666548,
+        "title": "Black / 43",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765699316,
+        "title": "Black / 44",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765732084,
+        "title": "Black / 45",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765764852,
+        "title": "Black / 46",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765797620,
+        "title": "Brown / 36",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765830388,
+        "title": "Brown / 37",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765863156,
+        "title": "Brown / 38",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765895924,
+        "title": "Brown / 39",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765928692,
+        "title": "Brown / 40",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765961460,
+        "title": "Brown / 41",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694765994228,
+        "title": "Brown / 42",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694766026996,
+        "title": "Brown / 43",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694766059764,
+        "title": "Brown / 44",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694766092532,
+        "title": "Brown / 45",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694766125300,
+        "title": "Brown / 46",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694841852148,
+        "title": "Dark Beige / 36",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694841884916,
+        "title": "Dark Beige / 37",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694841917684,
+        "title": "Dark Beige / 38",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694841950452,
+        "title": "Dark Beige / 39",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694841983220,
+        "title": "Dark Beige / 40",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694842015988,
+        "title": "Dark Beige / 41",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694842048756,
+        "title": "Dark Beige / 42",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694842081524,
+        "title": "Dark Beige / 43",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694842114292,
+        "title": "Dark Beige / 44",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694842147060,
+        "title": "Dark Beige / 45",
+        "price": 35,
+        "available": true
+      },
+      {
+        "id": 68694842179828,
+        "title": "Dark Beige / 46",
+        "price": 35,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_2xczae2xczae2xcz.jpg?v=1788270331",
+        "width": 896,
+        "height": 1195,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/birkan6.jpg?v=1788192441",
+        "width": 896,
+        "height": 1195,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/birkan5.jpg?v=1788192441",
+        "width": 896,
+        "height": 1195,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_qps5pjqps5pjqps5.jpg?v=1788270168",
+        "width": 896,
+        "height": 1195,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_4zx6gg4zx6gg4zx6.jpg?v=1796986004",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_mc9kzzmc9kzzmc9k.jpg?v=1796986004",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_zedd37zedd37zedd.jpg?v=1796986005",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_ibonieibonieibon.jpg?v=1796986005",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_tz8466tz8466tz84.jpg?v=1796986252",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_v0m7suv0m7suv0m7.jpg?v=1796986271",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_mggdi6mggdi6mggd.jpg?v=1796986252",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_5djq4f5djq4f5djq.jpg?v=1796986252",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_6k1r7k6k1r7k6k1r_1.jpg?v=1796986557",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_yn3odeyn3odeyn3o.jpg?v=1796986630",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_9m8qri9m8qri9m8q.jpg?v=1796986557",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Gemini_Generated_Image_6k1r7k6k1r7k6k1r.jpg?v=1796986557",
+        "width": 863,
+        "height": 1152,
+        "alt": "Birkenstock Boston"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/birkenstock"
+  },
+  {
+    "id": 9554020499700,
+    "handle": "tank-tob",
+    "title": "Tank Top",
+    "productType": "",
+    "tags": [
+      "men",
+      "T-Shirts"
+    ],
+    "price": 12,
+    "rawPrice": "12.000",
+    "sizes": [
+      "Beige",
+      "BLACK",
+      "Dark Gray",
+      "Light gray",
+      "Brown"
+    ],
+    "variants": [
+      {
+        "id": 48861414588660,
+        "title": "Beige / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861489594612,
+        "title": "Beige / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861489627380,
+        "title": "Beige / L",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861489660148,
+        "title": "Beige / XL",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861489692916,
+        "title": "BLACK / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861489725684,
+        "title": "BLACK / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861489758452,
+        "title": "BLACK / L",
+        "price": 12,
+        "available": false
+      },
+      {
+        "id": 48861489791220,
+        "title": "BLACK / XL",
+        "price": 12,
+        "available": false
+      },
+      {
+        "id": 68052447265012,
+        "title": "Dark Gray / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 68052447297780,
+        "title": "Dark Gray / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 68052447330548,
+        "title": "Dark Gray / L",
+        "price": 12,
+        "available": false
+      },
+      {
+        "id": 68052447363316,
+        "title": "Dark Gray / XL",
+        "price": 12,
+        "available": false
+      },
+      {
+        "id": 48861489955060,
+        "title": "Light gray / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861489987828,
+        "title": "Light gray / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861490020596,
+        "title": "Light gray / L",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861490053364,
+        "title": "Light gray / XL",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861490086132,
+        "title": "Brown / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861490118900,
+        "title": "Brown / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48861490151668,
+        "title": "Brown / L",
+        "price": 12,
+        "available": false
+      },
+      {
+        "id": 48861490184436,
+        "title": "Brown / XL",
+        "price": 12,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709145.jpg?v=1784287323",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709153.jpg?v=1784287323",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709161_0ebe2b98-f59e-492f-8efe-e8b5b6fdcb82.jpg?v=1784287323",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709173_1dee5e10-d638-43f1-a64f-9e7b142e49cb.jpg?v=1784287323",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709254_cce9c22e-fdb8-47ee-916c-80e9068ce83a.jpg?v=1784287364",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709260_cbac9311-0fa5-4017-a69d-8ca2fbdfd5ed.jpg?v=1784287363",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709268_74d6b2db-632e-46ba-a408-d23f1b4a5e2e.jpg?v=1784287364",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709177_ae422623-1e6e-4b85-8d99-71ddfcfd1121.jpg?v=1784287367",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/ChatGPTImageAug30_2026at02_37_54PM.png?v=1788090072",
+        "width": 941,
+        "height": 1672,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709188_3a40d67e-267e-44e5-a38f-cb14007d5e90.jpg?v=1784287367",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709216_92a74061-b73b-4064-b4b4-a46a28fcee46.jpg?v=1784287367",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709226_73fa4f3a-3bb3-4388-b0e7-69119c397c8a.jpg?v=1784287367",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709231_731611e1-fe3a-4f25-a8bc-1d7f41af110d.jpg?v=1784287367",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709238_4cbb54b8-836c-41e3-b188-934d209fbeef.jpg?v=1784287365",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709244_362ead72-558c-43d0-83f3-8a3dc6a12cfd.jpg?v=1784287367",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709251_9b3d0900-db39-4c23-afbe-408e09cf674a.jpg?v=1784287367",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Tank Top"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/size_chart_tank_top.png?v=1784290971",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Tank Top"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/tank-tob"
+  },
+  {
+    "id": 9553729847540,
+    "handle": "bs-pant",
+    "title": "B's Pant",
+    "productType": "",
+    "tags": [
+      "men",
+      "Pants"
+    ],
+    "price": 18,
+    "rawPrice": "18.000",
+    "sizes": [
+      "Brown",
+      "Black",
+      "Off White",
+      "Olive Green",
+      "Gray",
+      "oliva"
+    ],
+    "variants": [
+      {
+        "id": 48861232529652,
+        "title": "Brown / S",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 48861232562420,
+        "title": "Brown / M",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232595188,
+        "title": "Brown / L",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232627956,
+        "title": "Brown / XL",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232660724,
+        "title": "Black / S",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232693492,
+        "title": "Black / M",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232726260,
+        "title": "Black / L",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232759028,
+        "title": "Black / XL",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232791796,
+        "title": "Off White / S",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232824564,
+        "title": "Off White / M",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232857332,
+        "title": "Off White / L",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232890100,
+        "title": "Off White / XL",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232922868,
+        "title": "Olive Green / S",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 48861232955636,
+        "title": "Olive Green / M",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861232988404,
+        "title": "Olive Green / L",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861233021172,
+        "title": "Olive Green / XL",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861233053940,
+        "title": "Gray / S",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 48861233086708,
+        "title": "Gray / M",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861233119476,
+        "title": "Gray / L",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48861233152244,
+        "title": "Gray / XL",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48894091198708,
+        "title": "oliva / S",
+        "price": 18,
+        "available": true
+      },
+      {
+        "id": 48894091231476,
+        "title": "oliva / M",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48894091264244,
+        "title": "oliva / L",
+        "price": 18,
+        "available": false
+      },
+      {
+        "id": 48894091297012,
+        "title": "oliva / XL",
+        "price": 18,
+        "available": false
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709559_3b1990f2-cb27-42a8-8baf-56d7f58093d6.jpg?v=1784286336",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709564_35a72598-b8e8-4cdb-8f94-f9e3867b3d3e.jpg?v=1784286336",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709571_ac3bba39-d940-46ac-994c-403b5bafd499.jpg?v=1784286424",
+        "width": 3231,
+        "height": 5788,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709578_9603f3ed-9afa-436d-8d40-3bc9adfd0dc0.jpg?v=1784286422",
+        "width": 3142,
+        "height": 5665,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709580_6a53065e-7d93-4c86-bbb5-2001a431f604.jpg?v=1784286423",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709619_e6f5a234-5dcf-42da-a34b-44a06458a9ee.jpg?v=1784286421",
+        "width": 3226,
+        "height": 5881,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709624_c1623477-c933-4f4b-a900-f3a1d391227b.jpg?v=1784286418",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709629_56baf3f4-b56c-4786-9174-330800a0c982.jpg?v=1784286417",
+        "width": 3017,
+        "height": 5787,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709585_93d3f6c6-00b1-4617-8df3-79ae9036df85.jpg?v=1784286423",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709590_264d9eac-f081-4377-930f-388d512b7eed.jpg?v=1784286421",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709593_d5ab5eb8-51eb-4bf7-b720-f1bde6bcdaf8.jpg?v=1784286423",
+        "width": 3310,
+        "height": 5747,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709632_f4915193-ae9b-49f8-8012-b9274e7bd6e1.jpg?v=1784286422",
+        "width": 3189,
+        "height": 5884,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709637_e049b83d-e3cc-42cb-8914-e6116fc0168f.jpg?v=1784286422",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709640_6dc233b3-18cb-4cbf-882a-a8f9fb4609d2.jpg?v=1784286422",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709644_b814da12-0de0-48d4-87b3-940bce8dabbe.jpg?v=1784286418",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709647_4cc730c3-8f2d-4396-8353-7b18e6824579.jpg?v=1784286417",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709649_8552b339-47e7-433a-ba91-f38699a50ced.jpg?v=1784286421",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709596_9348c544-9294-416e-8f6d-97ecff9216c8.jpg?v=1784286423",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709602_e8a8d3f0-eeb2-4004-8127-50b9c3dd3f7d.jpg?v=1784286423",
+        "width": 3159,
+        "height": 5550,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709604_22ad76ab-42f2-427b-8a45-2b1e618b827a.jpg?v=1784286418",
+        "width": 3205,
+        "height": 5497,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709607_26cb3ba8-d0da-4f05-8a3f-d98a1c035d59.jpg?v=1784286422",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709612_396b4b3b-ca3b-428f-96ed-8d84c17cd09e.jpg?v=1784286421",
+        "width": 3376,
+        "height": 6000,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709618_c45515f5-bf33-4de5-b83d-3c364778dbd7.jpg?v=1784286421",
+        "width": 3228,
+        "height": 5811,
+        "alt": "B's Pant"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/size_chart_bs_pant.png?v=1784291022",
+        "width": 1080,
+        "height": 1350,
+        "alt": "B's Pant"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/bs-pant"
+  },
+  {
+    "id": 9554026856692,
+    "handle": "boxy-fit-t-shirt",
+    "title": "Boxy Fit T-shirt",
+    "productType": "",
+    "tags": [
+      "men",
+      "T-Shirts"
+    ],
+    "price": 15,
+    "rawPrice": "15.000",
+    "sizes": [
+      "Beige",
+      "Olive Green",
+      "Black",
+      "Blue",
+      "White",
+      "Green"
+    ],
+    "variants": [
+      {
+        "id": 48870118555892,
+        "title": "Beige / S",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118588660,
+        "title": "Beige / M",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118621428,
+        "title": "Beige / L",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118654196,
+        "title": "Beige / XL",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118686964,
+        "title": "Olive Green / S",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118719732,
+        "title": "Olive Green / M",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118752500,
+        "title": "Olive Green / L",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118785268,
+        "title": "Olive Green / XL",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118818036,
+        "title": "Black / S",
+        "price": 15,
+        "available": false
+      },
+      {
+        "id": 48870118850804,
+        "title": "Black / M",
+        "price": 15,
+        "available": false
+      },
+      {
+        "id": 48870118883572,
+        "title": "Black / L",
+        "price": 15,
+        "available": false
+      },
+      {
+        "id": 48870118916340,
+        "title": "Black / XL",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118949108,
+        "title": "Blue / S",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870118981876,
+        "title": "Blue / M",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870119014644,
+        "title": "Blue / L",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870119047412,
+        "title": "Blue / XL",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870119080180,
+        "title": "White / S",
+        "price": 15,
+        "available": false
+      },
+      {
+        "id": 48870119112948,
+        "title": "White / M",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870119145716,
+        "title": "White / L",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870119178484,
+        "title": "White / XL",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870119211252,
+        "title": "Green / S",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870119244020,
+        "title": "Green / M",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870119276788,
+        "title": "Green / L",
+        "price": 15,
+        "available": true
+      },
+      {
+        "id": 48870119309556,
+        "title": "Green / XL",
+        "price": 15,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709508_9b4b6e93-8f1d-4d34-913b-3e0adfffd440.jpg?v=1784285714",
+        "width": 3330,
+        "height": 5919,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709513_729b69ea-3414-49f4-ad37-46c6fd0e6061.jpg?v=1784285714",
+        "width": 3289,
+        "height": 5846,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709515_5207fb8e-07aa-4aa2-87e3-5d0939c025c5.jpg?v=1784285714",
+        "width": 3368,
+        "height": 5986,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709518_d3d108b3-419d-45fe-bd6b-9355b1c9e0d4.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709522_5d94099d-5ea6-4596-af49-9616881b9938.jpg?v=1784285715",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709475_602ac88e-ece7-4baf-8848-b505144a7806.jpg?v=1784285715",
+        "width": 3315,
+        "height": 5891,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709477_c48142a6-4690-4e8a-b2a0-12c1be9a3d49.jpg?v=1784285714",
+        "width": 3281,
+        "height": 5832,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709481_f161ee30-e9a7-41ef-964f-94de43e064ad.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709488_9b5600a1-4b58-4f6c-88e6-ec1337b1dd61.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709494_8b6c1f1e-f8b6-4efe-824d-88fbf2536550.jpg?v=1784285715",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709495_1b03794f-9cff-4f0e-bdd4-b7041d042c17.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709526_f4e63516-debc-44b9-91c3-f8444af6057a.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709529_22899df0-d5eb-4511-baac-cde5e6380d87.jpg?v=1784285714",
+        "width": 3269,
+        "height": 5810,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709534_cfdb6ed1-2adf-4d0b-8e24-3221a4236a45.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709500_0139dc34-8269-42fa-bd07-09ca0c64a7bc.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709501_6ff8d5ce-5b18-4dbc-80d1-9ca2a62110f8.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709504_fad085c7-4fed-4653-a346-6312a50ec0e0.jpg?v=1784285714",
+        "width": 3329,
+        "height": 5917,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709538_4d71953b-c51e-4d0d-a162-b05ab34f3f51.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709545_7a893b6d-6c27-4fee-aed4-c18bd7f771fe.jpg?v=1784285714",
+        "width": 3263,
+        "height": 5800,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709549_9fc4294a-be6c-4c2f-aef1-51114e26c5dc.jpg?v=1784285715",
+        "width": 3292,
+        "height": 5851,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709550_e444ee11-3862-4b9f-ae80-f6928e43e6ed.jpg?v=1784285714",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA709558_f1ffb94c-247b-4827-a67b-329a27b8abd1.jpg?v=1784285715",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Boxy Fit T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/size_chart_boxy_fit_2.png?v=1784291008",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Boxy Fit T-shirt"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/boxy-fit-t-shirt"
+  },
+  {
+    "id": 9553743282420,
+    "handle": "sleeveless-top-and-wide-leg-pants",
+    "title": "Sleeveless Top and Wide-Leg Pants",
+    "productType": "",
+    "tags": [
+      "women"
+    ],
+    "price": 29,
+    "rawPrice": "29.000",
+    "sizes": [
+      "Black",
+      "Blue",
+      "Burgundy",
+      "Beige"
+    ],
+    "variants": [
+      {
+        "id": 48861141270772,
+        "title": "Black / S",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861141303540,
+        "title": "Black / M",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861141336308,
+        "title": "Black / L",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861141369076,
+        "title": "Black / XL",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142221044,
+        "title": "Blue / S",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142319348,
+        "title": "Blue / M",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142417652,
+        "title": "Blue / L",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142515956,
+        "title": "Blue / XL",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142253812,
+        "title": "Burgundy / S",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142352116,
+        "title": "Burgundy / M",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142450420,
+        "title": "Burgundy / L",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142548724,
+        "title": "Burgundy / XL",
+        "price": 29,
+        "available": false
+      },
+      {
+        "id": 48861142286580,
+        "title": "Beige / S",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142384884,
+        "title": "Beige / M",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142483188,
+        "title": "Beige / L",
+        "price": 29,
+        "available": true
+      },
+      {
+        "id": 48861142581492,
+        "title": "Beige / XL",
+        "price": 29,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708670.jpg?v=1784131963",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708675.jpg?v=1784131963",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708679.jpg?v=1784131963",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708724.jpg?v=1784132003",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708735.jpg?v=1784132004",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708731.jpg?v=1784132003",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708814.jpg?v=1784131999",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708821.jpg?v=1784131995",
+        "width": 3363,
+        "height": 5902,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708833.jpg?v=1784132004",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708748.jpg?v=1784131998",
+        "width": 3226,
+        "height": 5841,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708761.jpg?v=1784131998",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708765.jpg?v=1784131999",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708786.jpg?v=1784131998",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708784.jpg?v=1784132000",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/WA708806.jpg?v=1784132001",
+        "width": 3376,
+        "height": 6000,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/size_chart_wideleg_pant.png?v=1784291022",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/size_chart_sleevless_top.png?v=1784291022",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Sleeveless Top and Wide-Leg Pants"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/sleeveless-top-and-wide-leg-pants"
+  },
+  {
+    "id": 9480602910964,
+    "handle": "ringer",
+    "title": "Ringer T-shirt",
+    "productType": "",
+    "tags": [
+      "men",
+      "T-Shirts"
+    ],
+    "price": 12,
+    "rawPrice": "12.000",
+    "sizes": [
+      "white-blue",
+      "burgundy-white",
+      "Black-burgundy",
+      "white-black",
+      "black-green",
+      "Navy",
+      "white-green",
+      "black-white"
+    ],
+    "variants": [
+      {
+        "id": 48361220899060,
+        "title": "white-blue / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361220931828,
+        "title": "white-blue / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361220964596,
+        "title": "white-blue / L",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361220997364,
+        "title": "white-blue / XL",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221030132,
+        "title": "burgundy-white / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221062900,
+        "title": "burgundy-white / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221095668,
+        "title": "burgundy-white / L",
+        "price": 12,
+        "available": false
+      },
+      {
+        "id": 48361221128436,
+        "title": "burgundy-white / XL",
+        "price": 12,
+        "available": false
+      },
+      {
+        "id": 48361221161204,
+        "title": "Black-burgundy / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221193972,
+        "title": "Black-burgundy / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221226740,
+        "title": "Black-burgundy / L",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221259508,
+        "title": "Black-burgundy / XL",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221292276,
+        "title": "white-black / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221325044,
+        "title": "white-black / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221357812,
+        "title": "white-black / L",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221390580,
+        "title": "white-black / XL",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221423348,
+        "title": "black-green / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221456116,
+        "title": "black-green / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221488884,
+        "title": "black-green / L",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221521652,
+        "title": "black-green / XL",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221554420,
+        "title": "Navy / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221587188,
+        "title": "Navy / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221619956,
+        "title": "Navy / L",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221652724,
+        "title": "Navy / XL",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221685492,
+        "title": "white-green / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221718260,
+        "title": "white-green / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221751028,
+        "title": "white-green / L",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221783796,
+        "title": "white-green / XL",
+        "price": 12,
+        "available": false
+      },
+      {
+        "id": 48361221816564,
+        "title": "black-white / S",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221849332,
+        "title": "black-white / M",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221882100,
+        "title": "black-white / L",
+        "price": 12,
+        "available": true
+      },
+      {
+        "id": 48361221914868,
+        "title": "black-white / XL",
+        "price": 12,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07894.jpg?v=1780168391",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07899.jpg?v=1780168391",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07904.png?v=1780165401",
+        "width": 2000,
+        "height": 2667,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07910.jpg?v=1780168391",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07803.jpg?v=1780166104",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07809_4500b95d-79a2-4247-b072-bbc506cbb9f6.jpg?v=1780169811",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07811.jpg?v=1780167225",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07813.jpg?v=1780167230",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07818.jpg?v=1780167234",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07823.jpg?v=1780167545",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07827.jpg?v=1780167551",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07830.jpg?v=1780167559",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07833.jpg?v=1780167580",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07835.jpg?v=1780167601",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07837.jpg?v=1780168028",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07839.jpg?v=1780168050",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07914.jpg?v=1780167491",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07921.jpg?v=1780167409",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07927.jpg?v=1780167438",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07931.jpg?v=1780167467",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07844.jpg?v=1780168080",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07846.jpg?v=1780168104",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07848.jpg?v=1780168149",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07850.jpg?v=1780168148",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07854.jpg?v=1780168208",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07862.jpg?v=1780168208",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07864.jpg?v=1780168208",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07866.jpg?v=1780168208",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07875.jpg?v=1780168321",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07878.jpg?v=1780168321",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07882.jpg?v=1780168321",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/DSC07891.jpg?v=1780168321",
+        "width": 2000,
+        "height": 3000,
+        "alt": "Ringer T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/size_chart_ringer.png?v=1780344470",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Ringer T-shirt"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/ringer"
+  },
+  {
+    "id": 8935295647988,
+    "handle": "racing-caps",
+    "title": "Racing Caps",
+    "productType": "",
+    "tags": [
+      "men",
+      "Racing caps"
+    ],
+    "price": 10,
+    "rawPrice": "10.000",
+    "sizes": [
+      "Ferrari black",
+      "Porsche",
+      "BMW",
+      "Mercedes",
+      "Redbull",
+      "Ferrari red"
+    ],
+    "variants": [
+      {
+        "id": 46121761210612,
+        "title": "Ferrari black",
+        "price": 10,
+        "available": true
+      },
+      {
+        "id": 46121761243380,
+        "title": "Porsche",
+        "price": 10,
+        "available": false
+      },
+      {
+        "id": 46121761276148,
+        "title": "BMW",
+        "price": 10,
+        "available": true
+      },
+      {
+        "id": 46121761308916,
+        "title": "Mercedes",
+        "price": 10,
+        "available": false
+      },
+      {
+        "id": 46121761341684,
+        "title": "Redbull",
+        "price": 10,
+        "available": false
+      },
+      {
+        "id": 47308544246004,
+        "title": "Ferrari red",
+        "price": 10,
+        "available": false
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/Artboard2.png?v=1736235612",
+        "width": 1080,
+        "height": 1080,
+        "alt": "Racing Caps"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/bmwcap_post.png?v=1736235612",
+        "width": 1082,
+        "height": 1080,
+        "alt": "Racing Caps"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/ferarriblackcap_post.png?v=1736235612",
+        "width": 1082,
+        "height": 1080,
+        "alt": "Racing Caps"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/mercedescap_pos2t.png?v=1736235612",
+        "width": 1082,
+        "height": 1080,
+        "alt": "Racing Caps"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/porschecap_post.png?v=1736235612",
+        "width": 1082,
+        "height": 1080,
+        "alt": "Racing Caps"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/ferrariredcap_post.png?v=1767603091",
+        "width": 1082,
+        "height": 1080,
+        "alt": "Racing Caps"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/racing-caps"
+  },
+  {
+    "id": 9437053911284,
+    "handle": "classic-polo",
+    "title": "Classic Polo T-shirt",
+    "productType": "",
+    "tags": [
+      "men",
+      "T-Shirts"
+    ],
+    "price": 24,
+    "rawPrice": "24.000",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "id": 48087974805748,
+        "title": "M / BLACK",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087974838516,
+        "title": "M / Brown",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087974871284,
+        "title": "M / Gray",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087974904052,
+        "title": "M / White",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087974936820,
+        "title": "L / BLACK",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087974969588,
+        "title": "L / Brown",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087975002356,
+        "title": "L / Gray",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087975035124,
+        "title": "L / White",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087975067892,
+        "title": "XL / BLACK",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087975100660,
+        "title": "XL / Brown",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087975133428,
+        "title": "XL / Gray",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48087975166196,
+        "title": "XL / White",
+        "price": 24,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9109.jpg?v=1777333535",
+        "width": 4000,
+        "height": 6000,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9107.jpg?v=1777333535",
+        "width": 4000,
+        "height": 6000,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9110.jpg?v=1777333531",
+        "width": 1711,
+        "height": 2566,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9097.jpg?v=1777333492",
+        "width": 3314,
+        "height": 4971,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9096.jpg?v=1777333493",
+        "width": 3318,
+        "height": 4977,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9095.jpg?v=1777333493",
+        "width": 3925,
+        "height": 5888,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9098.jpg?v=1777333492",
+        "width": 1834,
+        "height": 2751,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9101.jpg?v=1777333532",
+        "width": 3517,
+        "height": 5276,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9100.jpg?v=1777333534",
+        "width": 3497,
+        "height": 5245,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9103.jpg?v=1777333534",
+        "width": 3898,
+        "height": 5847,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9102.jpg?v=1777333532",
+        "width": 1863,
+        "height": 2795,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9105.jpg?v=1777333534",
+        "width": 3396,
+        "height": 5094,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9104.jpg?v=1777333535",
+        "width": 3668,
+        "height": 5502,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9106.jpg?v=1777333533",
+        "width": 1961,
+        "height": 2941,
+        "alt": "Classic Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/classic_POLO.png?v=1777337679",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Classic Polo T-shirt"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/classic-polo"
+  },
+  {
+    "id": 9437080617204,
+    "handle": "zip-up-polo",
+    "title": "Zip-up Polo T-shirt",
+    "productType": "",
+    "tags": [
+      "men",
+      "T-Shirts"
+    ],
+    "price": 24,
+    "rawPrice": "24.000",
+    "sizes": [
+      "LIGHT BLUE",
+      "White",
+      "BLACK",
+      "Brown"
+    ],
+    "variants": [
+      {
+        "id": 48088100864244,
+        "title": "LIGHT BLUE / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088100897012,
+        "title": "LIGHT BLUE / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088100929780,
+        "title": "LIGHT BLUE / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088100962548,
+        "title": "White / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088100995316,
+        "title": "White / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088101028084,
+        "title": "White / XL",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088101060852,
+        "title": "BLACK / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088101093620,
+        "title": "BLACK / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088101126388,
+        "title": "BLACK / XL",
+        "price": 24,
+        "available": false
+      },
+      {
+        "id": 48088101159156,
+        "title": "Brown / M",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088101191924,
+        "title": "Brown / L",
+        "price": 24,
+        "available": true
+      },
+      {
+        "id": 48088101224692,
+        "title": "Brown / XL",
+        "price": 24,
+        "available": true
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9120.jpg?v=1777337923",
+        "width": 3309,
+        "height": 4964,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9119.jpg?v=1777337921",
+        "width": 3615,
+        "height": 5422,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9118.jpg?v=1777337922",
+        "width": 3774,
+        "height": 5661,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9121.jpg?v=1777337920",
+        "width": 1738,
+        "height": 2607,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9124.jpg?v=1777337940",
+        "width": 3153,
+        "height": 4730,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9123.jpg?v=1777337940",
+        "width": 3260,
+        "height": 4890,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9122.jpg?v=1777337941",
+        "width": 3805,
+        "height": 5707,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9125.jpg?v=1777337938",
+        "width": 1618,
+        "height": 2427,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9132.jpg?v=1777337940",
+        "width": 3431,
+        "height": 5146,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9131.jpg?v=1777337940",
+        "width": 3236,
+        "height": 4854,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9130.jpg?v=1777337940",
+        "width": 3817,
+        "height": 5726,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9133.jpg?v=1777337938",
+        "width": 1799,
+        "height": 2698,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9128.jpg?v=1777337939",
+        "width": 3125,
+        "height": 4687,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9127.jpg?v=1777337940",
+        "width": 3399,
+        "height": 5098,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9126.jpg?v=1777337940",
+        "width": 3747,
+        "height": 5621,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9129.jpg?v=1777337938",
+        "width": 1651,
+        "height": 2476,
+        "alt": "Zip-up Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/POLO_WITH_ZIP.png?v=1777337949",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Zip-up Polo T-shirt"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/zip-up-polo"
+  },
+  {
+    "id": 9433280545012,
+    "handle": "textured-polo",
+    "title": "Textured Polo T-shirt",
+    "productType": "",
+    "tags": [
+      "men",
+      "T-Shirts"
+    ],
+    "price": 22,
+    "rawPrice": "22.000",
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "variants": [
+      {
+        "id": 48047978610932,
+        "title": "M / White",
+        "price": 22,
+        "available": false
+      },
+      {
+        "id": 48047978643700,
+        "title": "M / Olive Green",
+        "price": 22,
+        "available": false
+      },
+      {
+        "id": 48047978676468,
+        "title": "M / Navy",
+        "price": 22,
+        "available": true
+      },
+      {
+        "id": 48047978709236,
+        "title": "M / Beige",
+        "price": 22,
+        "available": false
+      },
+      {
+        "id": 48047978742004,
+        "title": "L / White",
+        "price": 22,
+        "available": true
+      },
+      {
+        "id": 48047978774772,
+        "title": "L / Olive Green",
+        "price": 22,
+        "available": false
+      },
+      {
+        "id": 48047978807540,
+        "title": "L / Navy",
+        "price": 22,
+        "available": false
+      },
+      {
+        "id": 48047978840308,
+        "title": "L / Beige",
+        "price": 22,
+        "available": true
+      },
+      {
+        "id": 48047978873076,
+        "title": "XL / White",
+        "price": 22,
+        "available": false
+      },
+      {
+        "id": 48047978905844,
+        "title": "XL / Olive Green",
+        "price": 22,
+        "available": false
+      },
+      {
+        "id": 48047978938612,
+        "title": "XL / Navy",
+        "price": 22,
+        "available": true
+      },
+      {
+        "id": 48047978971380,
+        "title": "XL / Beige",
+        "price": 22,
+        "available": false
+      }
+    ],
+    "images": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9042.jpg?v=1777139480",
+        "width": 4000,
+        "height": 5333,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9041.jpg?v=1777139480",
+        "width": 3921,
+        "height": 5228,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9040.jpg?v=1777139458",
+        "width": 3866,
+        "height": 5155,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9043.jpg?v=1777139478",
+        "width": 1938,
+        "height": 2584,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9037.jpg?v=1777139458",
+        "width": 4000,
+        "height": 5333,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9038.jpg?v=1777139458",
+        "width": 3893,
+        "height": 5191,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9036.jpg?v=1777139458",
+        "width": 3929,
+        "height": 5239,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9039.jpg?v=1777139457",
+        "width": 1713,
+        "height": 2284,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9060.jpg?v=1777139530",
+        "width": 4000,
+        "height": 5333,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9062.jpg?v=1777139545",
+        "width": 3793,
+        "height": 5057,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9058.jpg?v=1777139529",
+        "width": 4000,
+        "height": 5333,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9061_20112f8b-e2c7-4a92-994c-661ba7f1b89d.jpg?v=1777139529",
+        "width": 2230,
+        "height": 2973,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9063.jpg?v=1777139545",
+        "width": 4000,
+        "height": 5333,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9064.jpg?v=1777139544",
+        "width": 4000,
+        "height": 5333,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9065.jpg?v=1777139545",
+        "width": 3261,
+        "height": 4348,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/IMG_9066.jpg?v=1777139543",
+        "width": 2062,
+        "height": 2750,
+        "alt": "Textured Polo T-shirt"
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0733/6955/1092/files/TEXTURED_POLO_2.png?v=1777211156",
+        "width": 1080,
+        "height": 1350,
+        "alt": "Textured Polo T-shirt"
+      }
+    ],
+    "url": "https://bswearofficial.com/products/textured-polo"
+  }
+]

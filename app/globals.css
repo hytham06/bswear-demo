@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html,
+body {
+  background-color: #f7f7f5;
+  color: #111111;
+  font-family: var(--font-inter), var(--font-arabic), ui-sans-serif, system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+[dir="rtl"] {
+  font-family: var(--font-arabic), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Subtle custom scrollbar for sidebar and drawer */
+.editorial-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+
+.editorial-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.editorial-scroll::-webkit-scrollbar-thumb {
+  background: rgba(17, 17, 17, 0.14);
+  border-radius: 9999px;
+}
+
+.editorial-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(17, 17, 17, 0.28);
+}
